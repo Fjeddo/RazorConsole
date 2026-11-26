@@ -1,0 +1,31 @@
+@using Microsoft.AspNetCore.SignalR.Client
+@using Microsoft.Extensions.Configuration
+@namespace SignalRComponent.Components
+@inject IConfiguration Configuration;
+
+<p>@Forecast</p>
+
+@code
+{
+    private string Forecast { get; set; } = "none";
+
+    protected override async Task OnInitializedAsync()
+    {
+        var signalRHubUrl = Configuration.GetValue<string>("SignalRHubUrl")!;
+        Console.WriteLine($"SignalR Hub URL: {signalRHubUrl}");
+
+        var connection = new HubConnectionBuilder()
+            .WithUrl(signalRHubUrl)
+            .Build();
+
+        connection.On<string>("ReceiveMessage", s =>
+        {
+            Forecast = s;
+            InvokeAsync(StateHasChanged);
+        });
+
+        await connection.StartAsync();
+
+        await base.OnInitializedAsync();
+    }
+}

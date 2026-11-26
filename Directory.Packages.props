@@ -11,6 +11,8 @@
   <ItemGroup>
     <PackageVersion Include="Microsoft.AspNetCore.Components" Version="$(DotNetPackagesVersion)" />
     <PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="$(DotNetPackagesVersion)" />
+    <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.AspNetCore.SignalR.Client" Version="11.0.0" />
     <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="$(DotNetPackagesVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Logging" Version="$(DotNetPackagesVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="$(DotNetPackagesVersion)" />
@@ -18,6 +20,7 @@
     <PackageVersion Include="Microsoft.Extensions.Hosting" Version="$(DotNetPackagesVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Http" Version="$(DotNetPackagesVersion)" />
     <PackageVersion Include="NuGet.Versioning" Version="7.9.0" />
+    <PackageVersion Include="RazorConsole.Core" Version="0.7.0" />
     <PackageVersion Include="Spectre.Console" Version="0.57.2" />
     <PackageVersion Include="Microsoft.Agents.AI" Version="1.27.0" />
     <PackageVersion Include="Microsoft.Extensions.AI" Version="10.11.0" />

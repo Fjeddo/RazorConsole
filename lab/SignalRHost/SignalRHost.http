@@ -1,0 +1,11 @@
+@SignalRHost_HostAddress = http://localhost:5234
+
+GET {{SignalRHost_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{SignalRHost_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

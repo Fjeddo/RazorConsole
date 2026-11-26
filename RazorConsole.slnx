@@ -40,6 +40,10 @@
     <Project Path="examples/GalleryTextInput/GalleryTextInput.csproj" />
     <Project Path="examples/GalleryZIndex/GalleryZIndex.csproj" />
   </Folder>
+  <Folder Name="/lab/">
+    <Project Path="lab/SignalRComponent/SignalRComponent.csproj" />
+    <Project Path="lab/SignalRHost/SignalRHost.csproj" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="src/RazorConsole.Cli/RazorConsole.Cli.csproj" />
     <Project Path="src/RazorConsole.Core/RazorConsole.Core.csproj" />
